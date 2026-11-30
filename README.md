@@ -7,7 +7,7 @@
   <img alt="Django" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/Django.svg">&nbsp;&nbsp;
   <img alt="FastAPI" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/FastAPI.svg">&nbsp;&nbsp;
   <img alt="PostgreSQL" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/PostgreSQL.svg">&nbsp;&nbsp;
-  <img alt="RabbitMQ" height="40" width="40" src="https://www.rabbitmq.com/img/rabbitmq-logo.svg">&nbsp;&nbsp;
+  <img alt="RabbitMQ" height="48" width="48" src="https://www.rabbitmq.com/img/rabbitmq-logo.svg">&nbsp;&nbsp;
   <img alt="Docker" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/Docker.svg">&nbsp;&nbsp;
   <img alt="Git" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/GIT.svg">&nbsp;&nbsp;
   <img alt="VSCode" height="48" width="48" src="https://raw.githubusercontent.com/gui-bus/TechIcons/39bfd98a1eb81a823acdeb3b75e54fa60b95652d/Dark/VSCode.svg">&nbsp;&nbsp;
